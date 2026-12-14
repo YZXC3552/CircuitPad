@@ -808,7 +808,7 @@ $('demo').onclick=()=>loadDoc(demo());
 if(counterDemo)$('counter').onclick=()=>loadDoc(decode(counterDemo));
 else $('counter').hidden=true;
 $('help').onclick=()=>modal({
-  title:'使用说明',help:true,action:'知道了',
+  title:'使用说明 · CircuitPad v'+document.querySelector('meta[name="version"]').content,help:true,action:'知道了',
   body:`<div class="details">UIB-68 · 4,640 孔 · 768 组五孔夹 · 32 组电源夹<br>点击顶部方案名，可新建空白方案或载入示例。</div>
     <h3>放置与编辑元件</h3>
     <p><kbd>P</kbd> 打开元件库。DIP 可选脚数和排距，输入型号或下拉选用预设，点击最左列即可跨槽放置。窄体跨 E / F。宽体和数码管点上半区跨 C / G，点下半区跨 D / H。两脚元件依次点同行或同列的两个孔。</p>
@@ -821,6 +821,8 @@ $('help').onclick=()=>modal({
     <p>L / R 为左右板。信号区 1–3 从上至下，A–E、F–J 纵向各五孔相通。P1–P4 为双排电源轨，列号按信号区对齐，每排分成左右两段，各 25 孔。红蓝及正负号仅作定位。上方电源柱已忽略。</p>
     <h3>画布与保存</h3>
     <p>拖拽空白处平移，滚轮缩放，<kbd>0</kbd> 显示全板，<kbd>Ctrl Z</kbd> 撤销，<kbd>Ctrl Y</kbd> 重做。浏览器只保存当前草稿，请导出 JSON 留存。支持导入旧版，导出为 v2。PNG 输出全板图，CSV 包含引脚、导线和标签清单。</p>
+    <h3>关于项目</h3>
+    <p>© 2026 YZXC3552 · MIT License<br>AI 共同开发者 · OpenAI Codex<br><a target="_blank" rel="noopener noreferrer" href="https://github.com/YZXC3552/CircuitPad">项目主页与源码</a> · <a target="_blank" rel="noopener noreferrer" href="https://github.com/YZXC3552/CircuitPad/blob/main/LICENSE">许可证</a></p>
     <h3>结构依据</h3>
     <a target="_blank" rel="noopener noreferrer" href="https://www.kandh.com.tw/uploadfiles/592/Products/Electronic-Training-Equipment-and-Breadboard-Accessories/Breadboard-Accessories-EN/_en_uib-series-universal-interface-breadboard_11501.pdf">K&amp;H 规格表</a> · <a target="_blank" rel="noopener noreferrer" href="https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard">SparkFun 内部接法</a> · <a target="_blank" rel="noopener noreferrer" href="https://learn.adafruit.com/breadboards-for-beginners/breadboard-tips-and-tricks">Adafruit 分段电源轨</a>`
 });
