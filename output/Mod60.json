@@ -1,0 +1,1503 @@
+{
+  "version": 1,
+  "model": "UIB-68",
+  "name": "模60计数器 · 00–59",
+  "wires": [
+    {
+      "a": "LP1-+31",
+      "b": "LP1-+34",
+      "color": "#dc3b42",
+      "label": "P1 正轨中点"
+    },
+    {
+      "a": "LP1--31",
+      "b": "LP1--34",
+      "color": "#324259",
+      "label": "P1 负轨中点"
+    },
+    {
+      "a": "LP1-+03",
+      "b": "LP2-+03",
+      "color": "#dc3b42",
+      "label": "P1 → P2 · +5V"
+    },
+    {
+      "a": "LP1--04",
+      "b": "LP2--04",
+      "color": "#324259",
+      "label": "P1 → P2 · GND"
+    },
+    {
+      "a": "LP2-+31",
+      "b": "LP2-+34",
+      "color": "#dc3b42",
+      "label": "P2 正轨中点"
+    },
+    {
+      "a": "LP2--31",
+      "b": "LP2--34",
+      "color": "#324259",
+      "label": "P2 负轨中点"
+    },
+    {
+      "a": "LP2-+05",
+      "b": "LP3-+05",
+      "color": "#dc3b42",
+      "label": "P2 → P3 · +5V"
+    },
+    {
+      "a": "LP2--06",
+      "b": "LP3--06",
+      "color": "#324259",
+      "label": "P2 → P3 · GND"
+    },
+    {
+      "a": "LP3-+31",
+      "b": "LP3-+34",
+      "color": "#dc3b42",
+      "label": "P3 正轨中点"
+    },
+    {
+      "a": "LP3--31",
+      "b": "LP3--34",
+      "color": "#324259",
+      "label": "P3 负轨中点"
+    },
+    {
+      "a": "LP3-+03",
+      "b": "LP4-+03",
+      "color": "#dc3b42",
+      "label": "P3 → P4 · +5V"
+    },
+    {
+      "a": "LP3--04",
+      "b": "LP4--04",
+      "color": "#324259",
+      "label": "P3 → P4 · GND"
+    },
+    {
+      "a": "LP4-+31",
+      "b": "LP4-+34",
+      "color": "#dc3b42",
+      "label": "P4 正轨中点"
+    },
+    {
+      "a": "LP4--31",
+      "b": "LP4--34",
+      "color": "#324259",
+      "label": "P4 负轨中点"
+    },
+    {
+      "a": "L3-A43",
+      "b": "LP3-+43",
+      "color": "#dc3b42",
+      "label": "U1.16 · +5V"
+    },
+    {
+      "a": "L3-A49",
+      "b": "LP3-+49",
+      "color": "#dc3b42",
+      "label": "U1.10 ENT · +5V"
+    },
+    {
+      "a": "L3-J50",
+      "b": "LP4--50",
+      "color": "#324259",
+      "label": "U1.8 · GND"
+    },
+    {
+      "a": "L3-I45",
+      "b": "L3-I46",
+      "color": "#324259",
+      "label": "U1.3–4 装入 0"
+    },
+    {
+      "a": "L3-J46",
+      "b": "LP4--46",
+      "color": "#324259",
+      "label": "U1.4 装入 0 · GND"
+    },
+    {
+      "a": "L3-J47",
+      "b": "LP4--47",
+      "color": "#324259",
+      "label": "U1.5 装入 0 · GND"
+    },
+    {
+      "a": "L3-J48",
+      "b": "LP4--48",
+      "color": "#324259",
+      "label": "U1.6 装入 0 · GND"
+    },
+    {
+      "a": "L3-A12",
+      "b": "LP3-+12",
+      "color": "#dc3b42",
+      "label": "U2.16 · +5V"
+    },
+    {
+      "a": "L3-A18",
+      "b": "LP3-+18",
+      "color": "#dc3b42",
+      "label": "U2.10 ENT · +5V"
+    },
+    {
+      "a": "L3-J19",
+      "b": "LP4--19",
+      "color": "#324259",
+      "label": "U2.8 · GND"
+    },
+    {
+      "a": "L3-I14",
+      "b": "L3-I15",
+      "color": "#324259",
+      "label": "U2.3–4 装入 0"
+    },
+    {
+      "a": "L3-J15",
+      "b": "LP4--15",
+      "color": "#324259",
+      "label": "U2.4 装入 0 · GND"
+    },
+    {
+      "a": "L3-J16",
+      "b": "LP4--16",
+      "color": "#324259",
+      "label": "U2.5 装入 0 · GND"
+    },
+    {
+      "a": "L3-J17",
+      "b": "LP4--17",
+      "color": "#324259",
+      "label": "U2.6 装入 0 · GND"
+    },
+    {
+      "a": "L3-J49",
+      "b": "LP4-+49",
+      "color": "#dc3b42",
+      "label": "U1.7 ENP · +5V"
+    },
+    {
+      "a": "L3-H12",
+      "b": "L3-H43",
+      "color": "#db5b19",
+      "label": "/RST · U2.1 ↔ U1.1"
+    },
+    {
+      "a": "L3-G13",
+      "b": "L3-G44",
+      "color": "#008ebf",
+      "label": "CLK · U2.2 ↔ U1.2"
+    },
+    {
+      "a": "L3-A21",
+      "b": "LP3-+21",
+      "color": "#dc3b42",
+      "label": "U3.14 · +5V"
+    },
+    {
+      "a": "L3-A25",
+      "b": "LP3-+25",
+      "color": "#dc3b42",
+      "label": "U3.10 固定高 · +5V"
+    },
+    {
+      "a": "L3-J21",
+      "b": "LP4--21",
+      "color": "#324259",
+      "label": "U3.1 · GND"
+    },
+    {
+      "a": "L3-J22",
+      "b": "LP4--22",
+      "color": "#324259",
+      "label": "U3.2 · GND"
+    },
+    {
+      "a": "L3-J24",
+      "b": "LP4--24",
+      "color": "#324259",
+      "label": "U3.4 · GND"
+    },
+    {
+      "a": "L3-J25",
+      "b": "LP4--25",
+      "color": "#324259",
+      "label": "U3.5 · GND"
+    },
+    {
+      "a": "L3-J27",
+      "b": "LP4--27",
+      "color": "#324259",
+      "label": "U3.7 · GND"
+    },
+    {
+      "a": "L3-A35",
+      "b": "LP3-+35",
+      "color": "#dc3b42",
+      "label": "U4.14 · +5V"
+    },
+    {
+      "a": "L3-C35",
+      "b": "L3-C37",
+      "color": "#dc3b42",
+      "label": "U4.12 固定高"
+    },
+    {
+      "a": "L3-J35",
+      "b": "LP4--35",
+      "color": "#324259",
+      "label": "U4.1 · GND"
+    },
+    {
+      "a": "L3-J36",
+      "b": "LP4--36",
+      "color": "#324259",
+      "label": "U4.2 · GND"
+    },
+    {
+      "a": "L3-J38",
+      "b": "LP4--38",
+      "color": "#324259",
+      "label": "U4.4 · GND"
+    },
+    {
+      "a": "L3-J41",
+      "b": "LP4--41",
+      "color": "#324259",
+      "label": "U4.7 · GND"
+    },
+    {
+      "a": "L3-I38",
+      "b": "L3-I39",
+      "color": "#324259",
+      "label": "U4.4–5 固定低"
+    },
+    {
+      "a": "L3-B45",
+      "b": "L3-B39",
+      "color": "#245ad6",
+      "label": "个位 QA → U4.10"
+    },
+    {
+      "a": "L3-C48",
+      "b": "L3-C40",
+      "color": "#d77912",
+      "label": "个位 QD → U4.9"
+    },
+    {
+      "a": "L3-A41",
+      "b": "L3-A36",
+      "color": "#be3888",
+      "label": "/9 · U4.8 → U4.13"
+    },
+    {
+      "a": "L3-D41",
+      "b": "L3-D50",
+      "color": "#be3888",
+      "label": "/9 → U1.9 同步置零"
+    },
+    {
+      "a": "L3-B38",
+      "b": "L3-B32",
+      "color": "#8b54ca",
+      "label": "进位 · U4.11 → 分接列"
+    },
+    {
+      "a": "L3-C32",
+      "b": "L3-C26",
+      "color": "#8b54ca",
+      "label": "进位 → U3.9"
+    },
+    {
+      "a": "L3-E32",
+      "b": "L3-F32",
+      "color": "#8b54ca",
+      "label": "进位 · 跨槽"
+    },
+    {
+      "a": "L3-I32",
+      "b": "L3-I18",
+      "color": "#8b54ca",
+      "label": "进位 → U2.7 ENP"
+    },
+    {
+      "a": "L3-B14",
+      "b": "L3-B22",
+      "color": "#245ad6",
+      "label": "十位 QA → U3.13"
+    },
+    {
+      "a": "L3-C16",
+      "b": "L3-C23",
+      "color": "#a049ce",
+      "label": "十位 QC → U3.12"
+    },
+    {
+      "a": "L3-D27",
+      "b": "L3-D19",
+      "color": "#6a43b6",
+      "label": "/59 → U2.9 同步置零"
+    },
+    {
+      "a": "L2-A46",
+      "b": "LP2-+46",
+      "color": "#dc3b42",
+      "label": "U5.16 · +5V"
+    },
+    {
+      "a": "L2-J53",
+      "b": "LP3--53",
+      "color": "#324259",
+      "label": "U5.8 · GND"
+    },
+    {
+      "a": "L2-G48",
+      "b": "L2-G49",
+      "color": "#dc3b42",
+      "label": "U5.3–4 /LT、/BL"
+    },
+    {
+      "a": "L2-J48",
+      "b": "LP3-+48",
+      "color": "#dc3b42",
+      "label": "U5.3–4 · +5V"
+    },
+    {
+      "a": "L2-J50",
+      "b": "LP3--50",
+      "color": "#324259",
+      "label": "U5.5 LE · GND"
+    },
+    {
+      "a": "L2-I52",
+      "b": "L2-I45",
+      "color": "#245ad6",
+      "label": "个位 A · 译码输入"
+    },
+    {
+      "a": "L3-A45",
+      "b": "L2-J45",
+      "color": "#245ad6",
+      "label": "个位 QA → A"
+    },
+    {
+      "a": "L3-A46",
+      "b": "L2-J46",
+      "color": "#00977f",
+      "label": "个位 QB → B"
+    },
+    {
+      "a": "L3-A47",
+      "b": "L2-J47",
+      "color": "#a049ce",
+      "label": "个位 QC → C"
+    },
+    {
+      "a": "L3-B48",
+      "b": "L3-B51",
+      "color": "#d77912",
+      "label": "个位 QD → 分接列"
+    },
+    {
+      "a": "L3-A51",
+      "b": "L2-J51",
+      "color": "#d77912",
+      "label": "个位 QD → D"
+    },
+    {
+      "a": "L2-J58",
+      "b": "LP3-+58",
+      "color": "#dc3b42",
+      "label": "R15 上拉 · +5V"
+    },
+    {
+      "a": "L2-J40",
+      "b": "LP3-+40",
+      "color": "#dc3b42",
+      "label": "R16 上拉 · +5V"
+    },
+    {
+      "a": "L2-J41",
+      "b": "LP3-+41",
+      "color": "#dc3b42",
+      "label": "R17 上拉 · +5V"
+    },
+    {
+      "a": "L2-J59",
+      "b": "LP3-+59",
+      "color": "#dc3b42",
+      "label": "R18 上拉 · +5V"
+    },
+    {
+      "a": "L1-A55",
+      "b": "LP1--55",
+      "color": "#324259",
+      "label": "DS1.8 共阴 · GND"
+    },
+    {
+      "a": "L1-J55",
+      "b": "LP2--55",
+      "color": "#324259",
+      "label": "DS1.3 共阴 · GND"
+    },
+    {
+      "a": "L1-C47",
+      "b": "L2-A47",
+      "color": "#187eae",
+      "label": "个位 f 段"
+    },
+    {
+      "a": "L1-C48",
+      "b": "L2-A48",
+      "color": "#966121",
+      "label": "个位 g 段"
+    },
+    {
+      "a": "L1-C60",
+      "b": "L2-A60",
+      "color": "#d95f1d",
+      "label": "个位 a 段"
+    },
+    {
+      "a": "L1-C61",
+      "b": "L2-A61",
+      "color": "#2b6bd6",
+      "label": "个位 b 段"
+    },
+    {
+      "a": "L2-D49",
+      "b": "L2-D60",
+      "color": "#d95f1d",
+      "label": "个位 a 段输出"
+    },
+    {
+      "a": "L2-C50",
+      "b": "L2-C61",
+      "color": "#2b6bd6",
+      "label": "个位 b 段输出"
+    },
+    {
+      "a": "L2-B51",
+      "b": "L2-B56",
+      "color": "#0a9776",
+      "label": "个位 c 段输出"
+    },
+    {
+      "a": "L1-I52",
+      "b": "L1-I54",
+      "color": "#884abb",
+      "label": "个位 d 段输入"
+    },
+    {
+      "a": "L2-A15",
+      "b": "LP2-+15",
+      "color": "#dc3b42",
+      "label": "U6.16 · +5V"
+    },
+    {
+      "a": "L2-J22",
+      "b": "LP3--22",
+      "color": "#324259",
+      "label": "U6.8 · GND"
+    },
+    {
+      "a": "L2-G17",
+      "b": "L2-G18",
+      "color": "#dc3b42",
+      "label": "U6.3–4 /LT、/BL"
+    },
+    {
+      "a": "L2-J17",
+      "b": "LP3-+17",
+      "color": "#dc3b42",
+      "label": "U6.3–4 · +5V"
+    },
+    {
+      "a": "L2-J19",
+      "b": "LP3--19",
+      "color": "#324259",
+      "label": "U6.5 LE · GND"
+    },
+    {
+      "a": "L2-I21",
+      "b": "L2-I14",
+      "color": "#245ad6",
+      "label": "十位 A · 译码输入"
+    },
+    {
+      "a": "L3-A14",
+      "b": "L2-J14",
+      "color": "#245ad6",
+      "label": "十位 QA → A"
+    },
+    {
+      "a": "L3-A15",
+      "b": "L2-J15",
+      "color": "#00977f",
+      "label": "十位 QB → B"
+    },
+    {
+      "a": "L3-A16",
+      "b": "L2-J16",
+      "color": "#a049ce",
+      "label": "十位 QC → C"
+    },
+    {
+      "a": "L2-G19",
+      "b": "L2-G20",
+      "color": "#324259",
+      "label": "十位 D 固定低"
+    },
+    {
+      "a": "L2-J27",
+      "b": "LP3-+27",
+      "color": "#dc3b42",
+      "label": "R19 上拉 · +5V"
+    },
+    {
+      "a": "L2-J09",
+      "b": "LP3-+09",
+      "color": "#dc3b42",
+      "label": "R20 上拉 · +5V"
+    },
+    {
+      "a": "L2-J10",
+      "b": "LP3-+10",
+      "color": "#dc3b42",
+      "label": "R21 上拉 · +5V"
+    },
+    {
+      "a": "L1-A24",
+      "b": "LP1--24",
+      "color": "#324259",
+      "label": "DS2.8 共阴 · GND"
+    },
+    {
+      "a": "L1-J24",
+      "b": "LP2--24",
+      "color": "#324259",
+      "label": "DS2.3 共阴 · GND"
+    },
+    {
+      "a": "L1-C16",
+      "b": "L2-A16",
+      "color": "#187eae",
+      "label": "十位 f 段"
+    },
+    {
+      "a": "L1-C17",
+      "b": "L2-A17",
+      "color": "#966121",
+      "label": "十位 g 段"
+    },
+    {
+      "a": "L1-C29",
+      "b": "L2-A29",
+      "color": "#d95f1d",
+      "label": "十位 a 段"
+    },
+    {
+      "a": "L1-C30",
+      "b": "L2-A30",
+      "color": "#2b6bd6",
+      "label": "十位 b 段"
+    },
+    {
+      "a": "L2-D18",
+      "b": "L2-D29",
+      "color": "#d95f1d",
+      "label": "十位 a 段输出"
+    },
+    {
+      "a": "L2-C19",
+      "b": "L2-C30",
+      "color": "#2b6bd6",
+      "label": "十位 b 段输出"
+    },
+    {
+      "a": "L2-B20",
+      "b": "L2-B25",
+      "color": "#0a9776",
+      "label": "十位 c 段输出"
+    },
+    {
+      "a": "L1-I21",
+      "b": "L1-I23",
+      "color": "#884abb",
+      "label": "十位 d 段输入"
+    }
+  ],
+  "tags": [
+    {
+      "hole": "L3-F43",
+      "color": "#112a50",
+      "label": "U1 74LS163 个位 · 1 /CLR"
+    },
+    {
+      "hole": "L3-F44",
+      "color": "#116bbc",
+      "label": "U1.2 CLK"
+    },
+    {
+      "hole": "L3-F45",
+      "color": "#116bbc",
+      "label": "U1.3 A"
+    },
+    {
+      "hole": "L3-F46",
+      "color": "#116bbc",
+      "label": "U1.4 B"
+    },
+    {
+      "hole": "L3-F47",
+      "color": "#116bbc",
+      "label": "U1.5 C"
+    },
+    {
+      "hole": "L3-F48",
+      "color": "#116bbc",
+      "label": "U1.6 D"
+    },
+    {
+      "hole": "L3-F49",
+      "color": "#116bbc",
+      "label": "U1.7 ENP"
+    },
+    {
+      "hole": "L3-F50",
+      "color": "#116bbc",
+      "label": "U1.8 GND"
+    },
+    {
+      "hole": "L3-E50",
+      "color": "#116bbc",
+      "label": "U1.9 /LOAD"
+    },
+    {
+      "hole": "L3-E49",
+      "color": "#116bbc",
+      "label": "U1.10 ENT"
+    },
+    {
+      "hole": "L3-E48",
+      "color": "#116bbc",
+      "label": "U1.11 QD"
+    },
+    {
+      "hole": "L3-E47",
+      "color": "#116bbc",
+      "label": "U1.12 QC"
+    },
+    {
+      "hole": "L3-E46",
+      "color": "#116bbc",
+      "label": "U1.13 QB"
+    },
+    {
+      "hole": "L3-E45",
+      "color": "#116bbc",
+      "label": "U1.14 QA"
+    },
+    {
+      "hole": "L3-E44",
+      "color": "#64748b",
+      "label": "U1.15 RCO 空"
+    },
+    {
+      "hole": "L3-E43",
+      "color": "#116bbc",
+      "label": "U1.16 VCC"
+    },
+    {
+      "hole": "L3-F12",
+      "color": "#112a50",
+      "label": "U2 74LS163 十位 · 1 /CLR"
+    },
+    {
+      "hole": "L3-F13",
+      "color": "#116bbc",
+      "label": "U2.2 CLK"
+    },
+    {
+      "hole": "L3-F14",
+      "color": "#116bbc",
+      "label": "U2.3 A"
+    },
+    {
+      "hole": "L3-F15",
+      "color": "#116bbc",
+      "label": "U2.4 B"
+    },
+    {
+      "hole": "L3-F16",
+      "color": "#116bbc",
+      "label": "U2.5 C"
+    },
+    {
+      "hole": "L3-F17",
+      "color": "#116bbc",
+      "label": "U2.6 D"
+    },
+    {
+      "hole": "L3-F18",
+      "color": "#116bbc",
+      "label": "U2.7 ENP"
+    },
+    {
+      "hole": "L3-F19",
+      "color": "#116bbc",
+      "label": "U2.8 GND"
+    },
+    {
+      "hole": "L3-E19",
+      "color": "#116bbc",
+      "label": "U2.9 /LOAD"
+    },
+    {
+      "hole": "L3-E18",
+      "color": "#116bbc",
+      "label": "U2.10 ENT"
+    },
+    {
+      "hole": "L3-E17",
+      "color": "#64748b",
+      "label": "U2.11 QD 空"
+    },
+    {
+      "hole": "L3-E16",
+      "color": "#116bbc",
+      "label": "U2.12 QC"
+    },
+    {
+      "hole": "L3-E15",
+      "color": "#116bbc",
+      "label": "U2.13 QB"
+    },
+    {
+      "hole": "L3-E14",
+      "color": "#116bbc",
+      "label": "U2.14 QA"
+    },
+    {
+      "hole": "L3-E13",
+      "color": "#64748b",
+      "label": "U2.15 RCO 空"
+    },
+    {
+      "hole": "L3-E12",
+      "color": "#116bbc",
+      "label": "U2.16 VCC"
+    },
+    {
+      "hole": "L3-F21",
+      "color": "#112a50",
+      "label": "U3 74LS20 判59 · 1 1A"
+    },
+    {
+      "hole": "L3-F22",
+      "color": "#7451ad",
+      "label": "U3.2 1B"
+    },
+    {
+      "hole": "L3-F23",
+      "color": "#64748b",
+      "label": "U3.3 NC"
+    },
+    {
+      "hole": "L3-F24",
+      "color": "#7451ad",
+      "label": "U3.4 1C"
+    },
+    {
+      "hole": "L3-F25",
+      "color": "#7451ad",
+      "label": "U3.5 1D"
+    },
+    {
+      "hole": "L3-F26",
+      "color": "#64748b",
+      "label": "U3.6 1Y 空"
+    },
+    {
+      "hole": "L3-F27",
+      "color": "#7451ad",
+      "label": "U3.7 GND"
+    },
+    {
+      "hole": "L3-E27",
+      "color": "#7451ad",
+      "label": "U3.8 2Y"
+    },
+    {
+      "hole": "L3-E26",
+      "color": "#7451ad",
+      "label": "U3.9 2A"
+    },
+    {
+      "hole": "L3-E25",
+      "color": "#7451ad",
+      "label": "U3.10 2B"
+    },
+    {
+      "hole": "L3-E24",
+      "color": "#64748b",
+      "label": "U3.11 NC"
+    },
+    {
+      "hole": "L3-E23",
+      "color": "#7451ad",
+      "label": "U3.12 2C"
+    },
+    {
+      "hole": "L3-E22",
+      "color": "#7451ad",
+      "label": "U3.13 2D"
+    },
+    {
+      "hole": "L3-E21",
+      "color": "#7451ad",
+      "label": "U3.14 VCC"
+    },
+    {
+      "hole": "L3-F35",
+      "color": "#112a50",
+      "label": "U4 74LS00 判9 · 1 1A"
+    },
+    {
+      "hole": "L3-F36",
+      "color": "#7451ad",
+      "label": "U4.2 1B"
+    },
+    {
+      "hole": "L3-F37",
+      "color": "#64748b",
+      "label": "U4.3 1Y 空"
+    },
+    {
+      "hole": "L3-F38",
+      "color": "#7451ad",
+      "label": "U4.4 2A"
+    },
+    {
+      "hole": "L3-F39",
+      "color": "#7451ad",
+      "label": "U4.5 2B"
+    },
+    {
+      "hole": "L3-F40",
+      "color": "#64748b",
+      "label": "U4.6 2Y 空"
+    },
+    {
+      "hole": "L3-F41",
+      "color": "#7451ad",
+      "label": "U4.7 GND"
+    },
+    {
+      "hole": "L3-E41",
+      "color": "#7451ad",
+      "label": "U4.8 3Y"
+    },
+    {
+      "hole": "L3-E40",
+      "color": "#7451ad",
+      "label": "U4.9 3A"
+    },
+    {
+      "hole": "L3-E39",
+      "color": "#7451ad",
+      "label": "U4.10 3B"
+    },
+    {
+      "hole": "L3-E38",
+      "color": "#7451ad",
+      "label": "U4.11 4Y"
+    },
+    {
+      "hole": "L3-E37",
+      "color": "#7451ad",
+      "label": "U4.12 4A"
+    },
+    {
+      "hole": "L3-E36",
+      "color": "#7451ad",
+      "label": "U4.13 4B"
+    },
+    {
+      "hole": "L3-E35",
+      "color": "#7451ad",
+      "label": "U4.14 VCC"
+    },
+    {
+      "hole": "L2-F46",
+      "color": "#112a50",
+      "label": "U5 CD4511 个位 · 1 B"
+    },
+    {
+      "hole": "L2-F47",
+      "color": "#047b70",
+      "label": "U5.2 C"
+    },
+    {
+      "hole": "L2-F48",
+      "color": "#047b70",
+      "label": "U5.3 /LT"
+    },
+    {
+      "hole": "L2-F49",
+      "color": "#047b70",
+      "label": "U5.4 /BL"
+    },
+    {
+      "hole": "L2-F50",
+      "color": "#047b70",
+      "label": "U5.5 LE"
+    },
+    {
+      "hole": "L2-F51",
+      "color": "#047b70",
+      "label": "U5.6 D"
+    },
+    {
+      "hole": "L2-F52",
+      "color": "#047b70",
+      "label": "U5.7 A"
+    },
+    {
+      "hole": "L2-F53",
+      "color": "#047b70",
+      "label": "U5.8 VSS"
+    },
+    {
+      "hole": "L2-E53",
+      "color": "#047b70",
+      "label": "U5.9 e"
+    },
+    {
+      "hole": "L2-E52",
+      "color": "#047b70",
+      "label": "U5.10 d"
+    },
+    {
+      "hole": "L2-E51",
+      "color": "#047b70",
+      "label": "U5.11 c"
+    },
+    {
+      "hole": "L2-E50",
+      "color": "#047b70",
+      "label": "U5.12 b"
+    },
+    {
+      "hole": "L2-E49",
+      "color": "#047b70",
+      "label": "U5.13 a"
+    },
+    {
+      "hole": "L2-E48",
+      "color": "#047b70",
+      "label": "U5.14 g"
+    },
+    {
+      "hole": "L2-E47",
+      "color": "#047b70",
+      "label": "U5.15 f"
+    },
+    {
+      "hole": "L2-E46",
+      "color": "#047b70",
+      "label": "U5.16 VDD"
+    },
+    {
+      "hole": "L2-F15",
+      "color": "#112a50",
+      "label": "U6 CD4511 十位 · 1 B"
+    },
+    {
+      "hole": "L2-F16",
+      "color": "#047b70",
+      "label": "U6.2 C"
+    },
+    {
+      "hole": "L2-F17",
+      "color": "#047b70",
+      "label": "U6.3 /LT"
+    },
+    {
+      "hole": "L2-F18",
+      "color": "#047b70",
+      "label": "U6.4 /BL"
+    },
+    {
+      "hole": "L2-F19",
+      "color": "#047b70",
+      "label": "U6.5 LE"
+    },
+    {
+      "hole": "L2-F20",
+      "color": "#047b70",
+      "label": "U6.6 D"
+    },
+    {
+      "hole": "L2-F21",
+      "color": "#047b70",
+      "label": "U6.7 A"
+    },
+    {
+      "hole": "L2-F22",
+      "color": "#047b70",
+      "label": "U6.8 VSS"
+    },
+    {
+      "hole": "L2-E22",
+      "color": "#047b70",
+      "label": "U6.9 e"
+    },
+    {
+      "hole": "L2-E21",
+      "color": "#047b70",
+      "label": "U6.10 d"
+    },
+    {
+      "hole": "L2-E20",
+      "color": "#047b70",
+      "label": "U6.11 c"
+    },
+    {
+      "hole": "L2-E19",
+      "color": "#047b70",
+      "label": "U6.12 b"
+    },
+    {
+      "hole": "L2-E18",
+      "color": "#047b70",
+      "label": "U6.13 a"
+    },
+    {
+      "hole": "L2-E17",
+      "color": "#047b70",
+      "label": "U6.14 g"
+    },
+    {
+      "hole": "L2-E16",
+      "color": "#047b70",
+      "label": "U6.15 f"
+    },
+    {
+      "hole": "L2-E15",
+      "color": "#047b70",
+      "label": "U6.16 VDD"
+    },
+    {
+      "hole": "L1-G53",
+      "color": "#112a50",
+      "label": "DS1 SC56-11EWA 个位 · 1 e"
+    },
+    {
+      "hole": "L1-G54",
+      "color": "#a04c1b",
+      "label": "DS1.2 d"
+    },
+    {
+      "hole": "L1-G55",
+      "color": "#a04c1b",
+      "label": "DS1.3 K"
+    },
+    {
+      "hole": "L1-G56",
+      "color": "#a04c1b",
+      "label": "DS1.4 c"
+    },
+    {
+      "hole": "L1-G57",
+      "color": "#64748b",
+      "label": "DS1.5 DP 空"
+    },
+    {
+      "hole": "L1-C57",
+      "color": "#a04c1b",
+      "label": "DS1.6 b"
+    },
+    {
+      "hole": "L1-C56",
+      "color": "#a04c1b",
+      "label": "DS1.7 a"
+    },
+    {
+      "hole": "L1-C55",
+      "color": "#a04c1b",
+      "label": "DS1.8 K"
+    },
+    {
+      "hole": "L1-C54",
+      "color": "#a04c1b",
+      "label": "DS1.9 f"
+    },
+    {
+      "hole": "L1-C53",
+      "color": "#a04c1b",
+      "label": "DS1.10 g"
+    },
+    {
+      "hole": "L1-G22",
+      "color": "#112a50",
+      "label": "DS2 SC56-11EWA 十位 · 1 e"
+    },
+    {
+      "hole": "L1-G23",
+      "color": "#a04c1b",
+      "label": "DS2.2 d"
+    },
+    {
+      "hole": "L1-G24",
+      "color": "#a04c1b",
+      "label": "DS2.3 K"
+    },
+    {
+      "hole": "L1-G25",
+      "color": "#a04c1b",
+      "label": "DS2.4 c"
+    },
+    {
+      "hole": "L1-G26",
+      "color": "#64748b",
+      "label": "DS2.5 DP 空"
+    },
+    {
+      "hole": "L1-C26",
+      "color": "#a04c1b",
+      "label": "DS2.6 b"
+    },
+    {
+      "hole": "L1-C25",
+      "color": "#a04c1b",
+      "label": "DS2.7 a"
+    },
+    {
+      "hole": "L1-C24",
+      "color": "#a04c1b",
+      "label": "DS2.8 K"
+    },
+    {
+      "hole": "L1-C23",
+      "color": "#a04c1b",
+      "label": "DS2.9 f"
+    },
+    {
+      "hole": "L1-C22",
+      "color": "#a04c1b",
+      "label": "DS2.10 g"
+    },
+    {
+      "hole": "LP3-+07",
+      "color": "#dc3b42",
+      "label": "+5V 输入"
+    },
+    {
+      "hole": "LP3--07",
+      "color": "#324259",
+      "label": "GND 输入"
+    },
+    {
+      "hole": "L3-I13",
+      "color": "#008ebf",
+      "label": "CLK ↑ 输入"
+    },
+    {
+      "hole": "LP4--13",
+      "color": "#324259",
+      "label": "CLK 共地"
+    },
+    {
+      "hole": "L3-I12",
+      "color": "#db5b19",
+      "label": "/RST · 接地复位"
+    },
+    {
+      "hole": "LP4--12",
+      "color": "#324259",
+      "label": "复位开关 GND"
+    },
+    {
+      "hole": "LP3-+44",
+      "color": "#687685",
+      "label": "C1 100nF ①"
+    },
+    {
+      "hole": "LP3--44",
+      "color": "#687685",
+      "label": "C1 100nF ②"
+    },
+    {
+      "hole": "LP3-+13",
+      "color": "#687685",
+      "label": "C2 100nF ①"
+    },
+    {
+      "hole": "LP3--13",
+      "color": "#687685",
+      "label": "C2 100nF ②"
+    },
+    {
+      "hole": "LP3-+23",
+      "color": "#687685",
+      "label": "C3 100nF ①"
+    },
+    {
+      "hole": "LP3--23",
+      "color": "#687685",
+      "label": "C3 100nF ②"
+    },
+    {
+      "hole": "LP3-+36",
+      "color": "#687685",
+      "label": "C4 100nF ①"
+    },
+    {
+      "hole": "LP3--36",
+      "color": "#687685",
+      "label": "C4 100nF ②"
+    },
+    {
+      "hole": "LP2-+44",
+      "color": "#687685",
+      "label": "C5 100nF ①"
+    },
+    {
+      "hole": "LP2--44",
+      "color": "#687685",
+      "label": "C5 100nF ②"
+    },
+    {
+      "hole": "LP2-+13",
+      "color": "#687685",
+      "label": "C6 100nF ①"
+    },
+    {
+      "hole": "LP2--13",
+      "color": "#687685",
+      "label": "C6 100nF ②"
+    },
+    {
+      "hole": "L3-J12",
+      "color": "#db5b19",
+      "label": "R22 4.7kΩ ①"
+    },
+    {
+      "hole": "LP4-+12",
+      "color": "#db5b19",
+      "label": "R22 4.7kΩ ②"
+    },
+    {
+      "hole": "L2-H52",
+      "color": "#245ad6",
+      "label": "R15 4.7kΩ ①"
+    },
+    {
+      "hole": "L2-H58",
+      "color": "#245ad6",
+      "label": "R15 4.7kΩ ②"
+    },
+    {
+      "hole": "L2-H46",
+      "color": "#00977f",
+      "label": "R16 4.7kΩ ①"
+    },
+    {
+      "hole": "L2-H40",
+      "color": "#00977f",
+      "label": "R16 4.7kΩ ②"
+    },
+    {
+      "hole": "L2-G47",
+      "color": "#a049ce",
+      "label": "R17 4.7kΩ ①"
+    },
+    {
+      "hole": "L2-G41",
+      "color": "#a049ce",
+      "label": "R17 4.7kΩ ②"
+    },
+    {
+      "hole": "L2-G51",
+      "color": "#d77912",
+      "label": "R18 4.7kΩ ①"
+    },
+    {
+      "hole": "L2-G59",
+      "color": "#d77912",
+      "label": "R18 4.7kΩ ②"
+    },
+    {
+      "hole": "L1-A54",
+      "color": "#187eae",
+      "label": "R6 680Ω ①"
+    },
+    {
+      "hole": "L1-A47",
+      "color": "#187eae",
+      "label": "R6 680Ω ②"
+    },
+    {
+      "hole": "L1-B53",
+      "color": "#966121",
+      "label": "R7 680Ω ①"
+    },
+    {
+      "hole": "L1-B48",
+      "color": "#966121",
+      "label": "R7 680Ω ②"
+    },
+    {
+      "hole": "L1-A56",
+      "color": "#d95f1d",
+      "label": "R1 680Ω ①"
+    },
+    {
+      "hole": "L1-A60",
+      "color": "#d95f1d",
+      "label": "R1 680Ω ②"
+    },
+    {
+      "hole": "L1-B57",
+      "color": "#2b6bd6",
+      "label": "R2 680Ω ①"
+    },
+    {
+      "hole": "L1-B61",
+      "color": "#2b6bd6",
+      "label": "R2 680Ω ②"
+    },
+    {
+      "hole": "L1-J56",
+      "color": "#0a9776",
+      "label": "R3 680Ω ①"
+    },
+    {
+      "hole": "L2-A56",
+      "color": "#0a9776",
+      "label": "R3 680Ω ②"
+    },
+    {
+      "hole": "L1-J52",
+      "color": "#884abb",
+      "label": "R4 680Ω ①"
+    },
+    {
+      "hole": "L2-A52",
+      "color": "#884abb",
+      "label": "R4 680Ω ②"
+    },
+    {
+      "hole": "L1-J53",
+      "color": "#d24377",
+      "label": "R5 680Ω ①"
+    },
+    {
+      "hole": "L2-A53",
+      "color": "#d24377",
+      "label": "R5 680Ω ②"
+    },
+    {
+      "hole": "L2-H21",
+      "color": "#245ad6",
+      "label": "R19 4.7kΩ ①"
+    },
+    {
+      "hole": "L2-H27",
+      "color": "#245ad6",
+      "label": "R19 4.7kΩ ②"
+    },
+    {
+      "hole": "L2-H15",
+      "color": "#00977f",
+      "label": "R20 4.7kΩ ①"
+    },
+    {
+      "hole": "L2-H09",
+      "color": "#00977f",
+      "label": "R20 4.7kΩ ②"
+    },
+    {
+      "hole": "L2-G16",
+      "color": "#a049ce",
+      "label": "R21 4.7kΩ ①"
+    },
+    {
+      "hole": "L2-G10",
+      "color": "#a049ce",
+      "label": "R21 4.7kΩ ②"
+    },
+    {
+      "hole": "L1-A23",
+      "color": "#187eae",
+      "label": "R13 680Ω ①"
+    },
+    {
+      "hole": "L1-A16",
+      "color": "#187eae",
+      "label": "R13 680Ω ②"
+    },
+    {
+      "hole": "L1-B22",
+      "color": "#966121",
+      "label": "R14 680Ω ①"
+    },
+    {
+      "hole": "L1-B17",
+      "color": "#966121",
+      "label": "R14 680Ω ②"
+    },
+    {
+      "hole": "L1-A25",
+      "color": "#d95f1d",
+      "label": "R8 680Ω ①"
+    },
+    {
+      "hole": "L1-A29",
+      "color": "#d95f1d",
+      "label": "R8 680Ω ②"
+    },
+    {
+      "hole": "L1-B26",
+      "color": "#2b6bd6",
+      "label": "R9 680Ω ①"
+    },
+    {
+      "hole": "L1-B30",
+      "color": "#2b6bd6",
+      "label": "R9 680Ω ②"
+    },
+    {
+      "hole": "L1-J25",
+      "color": "#0a9776",
+      "label": "R10 680Ω ①"
+    },
+    {
+      "hole": "L2-A25",
+      "color": "#0a9776",
+      "label": "R10 680Ω ②"
+    },
+    {
+      "hole": "L1-J21",
+      "color": "#884abb",
+      "label": "R11 680Ω ①"
+    },
+    {
+      "hole": "L2-A21",
+      "color": "#884abb",
+      "label": "R11 680Ω ②"
+    },
+    {
+      "hole": "L1-J22",
+      "color": "#d24377",
+      "label": "R12 680Ω ①"
+    },
+    {
+      "hole": "L2-A22",
+      "color": "#d24377",
+      "label": "R12 680Ω ②"
+    }
+  ]
+}

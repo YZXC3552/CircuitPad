@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#245be4">
+<title>CircuitPad · 面包板布局规划器</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand" title="CircuitPad · 面包板布局规划器">
+    <svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+      <rect width="36" height="36" rx="10" fill="#285be8"/>
+      <g fill="none" stroke="white" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 24v-7l7-7h6M27 12v7l-7 7h-6"/>
+        <circle cx="9" cy="25" r="2.4" fill="#285be8"/><circle cx="27" cy="11" r="2.4" fill="#285be8"/>
+        <path d="m15.7 20.3 4.6-4.6"/>
+      </g>
+    </svg>
+    <b>CircuitPad</b>
+  </div>
+  <i class="divider"></i>
+  <div class="anchor title-anchor">
+    <button id="project" class="flat" data-popup="projectMenu" title="方案菜单"><span id="projectName"></span><i data-icon="down"></i></button>
+    <div id="projectMenu" class="menu" hidden>
+      <button id="new"><i data-icon="new"></i>新建空白方案</button>
+      <button id="rename"><i data-icon="edit"></i>重命名</button>
+      <hr>
+      <button id="demo"><i data-icon="board"></i>载入示例布局</button>
+      <button id="counter"><i data-icon="chip"></i>载入模 60 计数器</button>
+    </div>
+  </div>
+  <span id="sync"><i data-icon="checked"></i><span id="saveState">已保存到本地</span></span>
+  <div class="spacer"></div>
+  <button class="flat square" id="help" title="使用说明和快捷键 (?)" aria-label="使用说明"><i data-icon="help"></i></button>
+  <i class="divider actions"></i>
+  <button id="import" class="border" title="导入 JSON 方案"><i data-icon="upload"></i><span>导入</span></button>
+  <input type="file" id="file" accept=".json,application/json" hidden>
+  <div class="anchor">
+    <button id="export" class="blue" data-popup="exportMenu" title="导出方案或布线图"><i data-icon="download"></i>导出<i data-icon="down"></i></button>
+    <div id="exportMenu" class="menu right" hidden>
+      <button id="save"><i data-icon="file"></i>方案文件 <small>JSON</small></button>
+      <button id="image"><i data-icon="image"></i>高清布线图 <small>PNG</small></button>
+      <button id="csv"><i data-icon="list"></i>搭建清单 <small>CSV</small></button>
+    </div>
+  </div>
+</header>
+<main>
+  <div id="stage" role="region" aria-label="UIB-68 面包板工作区">
+    <canvas id="base" aria-hidden="true"></canvas>
+    <canvas id="overlay" tabindex="0" aria-label="面包板，滚轮缩放，拖动空白处平移，选择元件后点击放置，连接模式点击同行或同列的两个孔布线"></canvas>
+    <div class="topbar">
+      <div class="railbar">
+        <div class="float tools" aria-label="工具">
+          <button data-mode="parts" title="元件库 (P)"><i data-icon="chip"></i><span>元件库</span></button>
+          <button data-mode="connect" title="连接模式 (C)"><i data-icon="wire"></i><span>连接模式</span></button>
+          <button data-mode="browse" title="浏览模式 (V)"><i data-icon="eye"></i><span>浏览模式</span></button>
+          <i class="divider"></i>
+          <button data-mode="tag" title="标注孔位 (T)"><i data-icon="tag"></i><span>孔位标签</span></button>
+        </div>
+        <div class="float history">
+          <button id="undo" class="square" title="撤销 (Ctrl+Z)" aria-label="撤销"><i data-icon="undo"></i></button>
+          <button id="redo" class="square" title="重做 (Ctrl+Y)" aria-label="重做"><i data-icon="redo"></i></button>
+        </div>
+      </div>
+      <div class="anchor">
+        <button class="float" id="layers" data-popup="layersMenu" title="显示设置"><i data-icon="layers"></i><span>显示设置</span><i data-icon="down"></i></button>
+        <div id="layersMenu" class="menu right" hidden>
+          <label><input type="checkbox" id="showParts" checked>元件</label>
+          <label><input type="checkbox" id="showPins" checked>引脚编号</label>
+          <label><input type="checkbox" id="showTags" checked>孔位标签</label>
+          <label><input type="checkbox" id="showWires" checked>导线</label>
+          <label><input type="checkbox" id="showNumbers" checked>行列坐标</label>
+          <label><input type="checkbox" id="showClips">内部连接</label>
+          <hr>
+          <label><input type="checkbox" id="showDots" checked>画布点阵</label>
+        </div>
+      </div>
+    </div>
+    <div id="notice" role="status" hidden></div>
+    <div id="placing" class="float" hidden>
+      <span id="placingName"></span><button id="flip" title="旋转 180° (R)" aria-label="旋转 180 度"><i data-icon="rotate"></i>180°</button>
+      <i class="divider"></i><button id="stopPlace" title="结束放置 (Esc)" aria-label="结束放置"><i data-icon="close"></i></button>
+    </div>
+    <div class="float zoom">
+      <button id="minus" class="square" title="缩小 (-)" aria-label="缩小"><i data-icon="minus"></i></button>
+      <button id="scale" title="还原比例">100%</button>
+      <button id="plus" class="square" title="放大 (+)" aria-label="放大"><i data-icon="plus"></i></button>
+      <i class="divider"></i>
+      <button id="fit" class="square" title="适应画布 (0)" aria-label="适应画布"><i data-icon="fit"></i></button>
+    </div>
+    <div id="canvasHint"><i data-icon="mouse"></i>滚轮缩放<i data-icon="hand"></i>拖拽平移<i data-icon="rclick"></i>右键标注</div>
+    <div id="tip" hidden></div>
+    <button id="panelToggle" class="float square" aria-label="展开或收起侧栏" title="布线面板"><i data-icon="panel"></i></button>
+  </div>
+  <aside>
+    <section id="settings">
+      <div class="sectionTitle"><h2 id="panelTitle"></h2><button class="flat square" id="collapse" title="收起侧栏" aria-label="收起侧栏"><i data-icon="panel"></i></button></div>
+      <div id="library" hidden>
+        <div id="catalog"></div>
+        <div id="partConfig" hidden>
+          <div class="configRow" id="dipConfig">
+            <select id="dipCount" aria-label="双列直插引脚数"></select>
+            <select id="dipPitch" aria-label="双列直插排距">
+              <option value="3">窄体 · 3 孔距</option>
+              <option value="6">宽体 · 6 孔距</option>
+            </select>
+          </div>
+          <div class="configTop">
+            <label id="valueLabel" for="partValue">型号</label>
+            <span id="refHint"></span>
+          </div>
+          <div class="configRow">
+            <div class="textField"><input id="partValue" maxlength="24" type="text" aria-label="元件型号或规格" autocomplete="off">
+            <button class="flat square" data-popup="valuesMenu" title="选择常用规格" aria-label="选择常用规格"><i data-icon="down"></i></button>
+            <div id="valuesMenu" class="menu right" hidden></div></div>
+          </div>
+        </div>
+        <p id="partHint">选择元件后，在面包板上点击放置。</p>
+        <button id="goPlace" class="blue" hidden>回到面包板放置</button>
+      </div>
+      <div id="styling">
+        <div class="labelRow"><label id="colorTitle">导线颜色</label><span id="colorName"></span></div>
+        <div id="palette" class="palette"></div>
+        <div id="wireField">
+          <label for="wireName">导线标签</label>
+          <div class="textField">
+            <input id="wireName" type="text" maxlength="36" autocomplete="off" placeholder="输入或选择标签（可选）">
+            <button class="flat square" data-popup="namesMenu" title="选择常用标签" aria-label="选择常用标签"><i data-icon="down"></i></button>
+            <div id="namesMenu" class="menu" hidden></div>
+          </div>
+        </div>
+        <p id="tagInfo" hidden>单击要标注的孔位，输入标签名称。再次点击可编辑已有标签。</p>
+      </div>
+      <div id="inspectInfo" hidden></div>
+    </section>
+    <section id="records">
+      <div class="tabs">
+        <button data-tab="parts">元件<span></span></button>
+        <button data-tab="wires">导线<span></span></button>
+        <button data-tab="tags" title="孔位标签">标签<span></span></button>
+        <div class="spacer"></div>
+        <button class="flat square" id="search" title="搜索标签或坐标" aria-label="搜索"><i data-icon="search"></i></button>
+      </div>
+      <div id="filter" hidden><div class="textField"><i data-icon="search"></i><input type="search" id="query" placeholder="搜索名称或孔位"></div></div>
+      <div id="items"></div>
+    </section>
+  </aside>
+</main>
+<footer>
+  <span class="model"><i data-icon="board"></i>UIB-68</span><i class="divider"></i><span>4,640 孔</span>
+  <span id="totals"></span>
+  <div class="spacer"></div>
+  <span id="coord"></span>
+  <span id="step"></span>
+</footer>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <form id="editor">
+    <div class="sectionTitle"><h2 id="dialogTitle"></h2><button id="close" class="flat square" type="button" aria-label="关闭"><i data-icon="close"></i></button></div>
+    <div id="dialogBody"></div>
+    <div id="dialogActions"><button id="remove" type="button" class="flat red"><i data-icon="trash"></i>删除</button>
+      <div class="spacer"></div><button id="cancel" type="button" class="border">取消</button><button id="submit" class="blue">保存</button></div>
+  </form>
+</dialog>
+<script src="model.js"></script>
+<script src="parts.js"></script>
+<script src="project.js"></script>
+<script src="library.js"></script>
+<script src="part-art.js"></script>
+<script src="draw.js"></script>
+<script src="icons.js"></script>
+<script>const counterDemo=null;</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+node_modules/
+coverage/
+.cache/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.zip
+*.log
+*.tmp
+*.pem
+*.key
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local reference materials and private backups
+/input/
+*.bundle
